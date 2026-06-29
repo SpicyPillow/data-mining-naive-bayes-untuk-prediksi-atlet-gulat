@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>
+		@yield('title') | Aplikasi Klasifikasi Kelayakan Calon Penerima Bansos
+	</title>
+	<!-- Favicons -->
+	<link rel="apple-touch-icon" href="{{asset('assets/img/favicon/apple-touch-icon.png')}}" sizes="180x180">
+	<link rel="icon" href="{{asset('assets/img/favicon/favicon-32x32.png')}}" sizes="32x32" type="image/png">
+	<link rel="icon" href="{{asset('assets/img/favicon/favicon-16x16.png')}}" sizes="16x16" type="image/png">
+	<link rel="mask-icon" href="{{asset('assets/img/favicon/safari-pinned-tab.svg')}}" color="#563d7c">
+	<link rel="icon" href="{{asset('assets/img/favicon/favicon.ico')}}">
+	<meta name="msapplication-config" content="{{asset('assets/img/favicons/browserconfig.xml')}}">
+	<meta name="theme-color" content="#563d7c">
+	<meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+
+	<!-- Fontawesome -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<!-- Volt CSS -->
+	<link type="text/css" href="{{asset('css/volt.css')}}" rel="stylesheet">
+
+	<!-- Core -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+	<!-- Vendor JS -->
+	<script src="{{asset('assets/js/on-screen.umd.min.js')}}"></script>
+
+	<!-- Slider -->
+	<script src="{{asset('assets/js/nouislider.min.js')}}"></script>
+
+	<!-- Smooth scroll -->
+	<script src="{{asset('assets/js/smooth-scroll.polyfills.min.js')}}"></script>
+
+	<!-- Volt JS -->
+	<script src="{{asset('assets/js/volt.js')}}"></script>
+</head>
+
+<body>
+	<section class="vh-100 d-flex align-items-center justify-content-center">
+		<div class="container">@yield('content')</div>
+	</section>
+</body>
+
+</html>
